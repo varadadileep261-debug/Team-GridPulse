@@ -1,0 +1,14 @@
+{
+    "project": "Team GridPulse",
+    "model": "Class-Weighted CNN",
+    "input_type": "Daily peak demand",
+    "sequence_length": 7,
+    "input_shape": [
+        7,
+        1
+    ],
+    "scaler_mean": 229980.4004016037,
+    "scaler_scale": 27452.368999486367,
+    "prediction_threshold": 0.5,
+    "target": "Next-day peak demand"
+}
